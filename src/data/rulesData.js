@@ -3,7 +3,7 @@ export const rules = [
    "Participants are allowed only from the Department of Computer Science and Applications, IT, Data Science departments, etc.",
     "Participants must attend the inaugural function.",
     "Participants must bring their ID card and Bonafide certificate (mentioning the name of the department) to enter the college premises.",
-    "The reporting time for online-registered candidates is 8:30 AM. On-the-spot registration is open from 8:30 AM to 8:55 AM.",
+   "The reporting time for online-registered candidates is 8:30 AM. On-the-spot registration is open from 8:30 AM to 8:55 AM. Please note that TECH NOVA (Paper Presentation) does not offer on-the-spot registration. Participants must register online in advance.",
     "Registration will strictly close at 8:55 AM.",
     "Participants must register by scanning the QR code or using the link in the BIO.",
     "Participants are expected to dress appropriately and maintain decorum. Wearing torn jeans or T-shirts bearing inappropriate slogans or captions is strictly prohibited.",
