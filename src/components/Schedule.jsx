@@ -8,7 +8,7 @@ const schedule = [
   { name: "Dual Adaptune", time: "2:00 PM – 3:30 PM", number: "03" },
   { name: "Treasure Hunt", time: "11:30 AM – 2:00 PM", number: "04" },
   { name: "Start Music", time: "11:00 AM – 1:30 PM", number: "05" },
-  { name: "Prompt Image", time: "2:00 PM – 3:30 PM", number: "06" },
+  { name: "Prompt Image", time: "1:30 PM – 3:30 PM", number: "06" },
   { name: "Code Switch", time: "10:30 AM – 12:00 PM", number: "07" },
   { name: "Tech Chareds", time: "11:30 AM – 1:00 PM", number: "08" },
   { name: "Valedictory & Prize Distribution", time: "3:45 PM – 4:45 PM", featured: true }
