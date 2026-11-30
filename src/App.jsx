@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar.jsx";
 import Hero from "./components/Hero.jsx";
+import Schedule from "./components/Schedule.jsx";
 import Events from "./pages/Events.jsx";
 import About from "./components/About.jsx";
 import Rules from "./components/Rules.jsx";
@@ -26,6 +27,7 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <Schedule />
         <Events />
         <About />
         <Rules />

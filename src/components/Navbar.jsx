@@ -5,6 +5,7 @@ import "../styles/navbar.css";
 
 const links = [
   ["Home", "/#home"],
+  ["Schedule", "/#schedule"],
   ["Events", "/#events"],
   ["About", "/#about"],
   ["Rules", "/#rules"],
