@@ -195,7 +195,7 @@ export default function EventDetail({ eventId }) {
           </a>
         ) : (
           <span className="event-register-pending">
-            Registration link will be added soon
+            Registration closed
           </span>
         )}
       </section>

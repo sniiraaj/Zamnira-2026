@@ -9,7 +9,7 @@ export default {
   contact: "+91 9994089208"
 },
 icon: "image",
-  registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfvjR0_8DeybMqRY69isQ9BERhO6kq8LUUqoFRFJB9yvkvF1A/viewform?usp=publish-editor",
+  registrationUrl: "",
   rules: [
     "Participants can participate individually or in teams of 2.",
     "Topics will be provided on the spot.",
