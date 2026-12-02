@@ -5,7 +5,7 @@ const schedule = [
   { name: "Inauguration", time: "9:00 AM – 10:00 AM", featured: true },
   { name: "Paper Presentation", time: "10:15 AM – 11:45 AM", number: "01" },
   { name: "Title Event", time: "12:00 PM – 1:30 PM", number: "02" },
-  { name: "Dual Adaptune", time: "2:00 PM – 3:30 PM", number: "03" },
+  { name: "Ship Wreck", time: "2:00 PM – 3:30 PM", number: "03" },
   { name: "Treasure Hunt", time: "11:30 AM – 2:00 PM", number: "04" },
   { name: "Start Music", time: "11:00 AM – 1:30 PM", number: "05" },
   { name: "Prompt Image", time: "1:30 PM – 3:30 PM", number: "06" },

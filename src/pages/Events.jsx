@@ -1,8 +1,8 @@
-import { ArrowUpRight, Code2, Image, MessagesSquare, Megaphone, Users, Crown, Music2, MapPinned } from "lucide-react";
+import { ArrowUpRight, Code2, Image, MessagesSquare, Megaphone, Users, Crown, Music2, MapPinned, Anchor } from "lucide-react";
 import { eventGroups } from "../data/eventsData.js";
 import "../styles/events.css";
 
-const icons = [Code2, Image, MessagesSquare, Megaphone, Users, Crown, Music2, MapPinned];
+const icons = [Code2, Image, MessagesSquare, Megaphone, Anchor, Crown, Music2, MapPinned];
 
 export default function Events() {
   let iconIndex = 0;

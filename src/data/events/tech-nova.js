@@ -13,7 +13,7 @@ export default {
 
   icon: "presentation",
 
-  registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLScNXgwrk2yL-bc-3Qlru6JUTxe7byDuwMIDz_NwvepjxGLptg/viewform?usp=publish-editor",
+  registrationUrl: "",
 
   domains: [
     "Privacy-preserving ML",
