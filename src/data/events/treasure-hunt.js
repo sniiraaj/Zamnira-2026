@@ -9,7 +9,7 @@ export default {
   contact: "+91 6369662366"
 },
 icon: "map",
-  registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfc57Up8V1gTkhtbxHwyJUMRZW7Gu0svdabnueIbiR60RnMoQ/viewform?usp=publish-editor",
+  registrationUrl: "",
   rules: [
     "Each team must consist of a minimum of 2 members and a maximum of 4 members.",
     "The use of mobile phones, electronic gadgets or external assistance during the event is strictly prohibited.",

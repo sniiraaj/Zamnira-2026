@@ -9,7 +9,7 @@ export default {
   contact: "+91 8668155161"
 },
 icon: "code",
-  registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSehhvhEM4C5aoSYk_TborVc6peBxvWPBgfa4R1wuUNsYuNu5A/viewform?usp=publish-editor",
+  registrationUrl: "",
   rules: [
     "Participants can participate individually or in teams of 2.",
     "A programming problem will be provided on the spot.",

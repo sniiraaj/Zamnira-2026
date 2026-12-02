@@ -9,7 +9,7 @@ export default {
   contact: "+91 9500039972"
 },
   icon: "messages",
-  registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeuqT7kpRMMM6O7uP1d0B_Facl02IGQHZOGwwDZfU4m7TKowQ/viewform?usp=publish-editor",
+  registrationUrl: "",
   rules: [
     "Each team must consist of 2 participants.",
     "The event will have 2 rounds.",

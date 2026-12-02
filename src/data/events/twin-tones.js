@@ -8,7 +8,7 @@ export default {
     contact: "+91 6385612099"
   },
   icon: "anchor",
-  registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLScHcKGw_JTE-beOdOEpoBuXPJ1D70DO3aooS9pRnS1znMezkg/viewform?usp=header",
+  registrationUrl: "",
   rules: [
     "Each college can be represented by only one participant.",
     "Participants may choose characters, achievers, or personalities from any field.",

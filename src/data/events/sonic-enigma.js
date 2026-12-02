@@ -9,7 +9,7 @@ export default {
   contact: "+91 9042830975"
 },
 icon: "music-waveform",
-  registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfhxTzMytSvUqQvLQF4jxIq_n2maQgQRZqAZNCSVEWjLKrcKw/viewform?usp=publish-editor",
+  registrationUrl: "",
   rules: [
     "Each team must consist of a minimum of 2 members and a maximum of 3 members.",
     "The use of mobile phones, smartwatches or any electronic devices during the event is strictly prohibited.",

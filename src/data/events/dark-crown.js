@@ -9,7 +9,7 @@ export default {
   contact: "+91 7868060627"
 },
 icon: "crown",
-  registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc7b5wKsPy01o-SLDPdKrxjRAGq0Wgq1lth3FCWLOy_VM7aCw/viewform?usp=publish-editor",
+  registrationUrl: "",
 rules: [
     "Participants will compete individually for the titles of Mr. Zamnira and Ms. Zamnira.",
     "All participants must take part in the first round.",
